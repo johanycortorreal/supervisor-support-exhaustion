@@ -94,4 +94,7 @@ The two files have 6,497 people. 3,274 are in the analysis. Each row that was re
 | `python/` | Runs the SQL, calculates the intervals and draws the chart |
 | `data/` | Results and cleaning counts, with no individual answers |
 
+## How to cite this
+Cortorreal, J. (2026). *Workers with a helpful supervisor report less exhaustion* (Version 1.0.0) [Independent data analysis]. Zenodo. https://doi.org/10.5281/zenodo.25808136
+
 By Johany Cortorreal. I used AI (Claude) as a tool for the code, analysis and drafting. I am responsible for this work.

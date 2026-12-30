@@ -7,5 +7,6 @@ authors:
     given-names: Johany
     orcid: "https://orcid.org/0009-0002-8285-8408"
 version: 1.0.0
+doi: 10.5281/zenodo.25808136
 license: CC-BY-4.0
 repository-code: "https://github.com/johanycortorreal/supervisor-support-exhaustion"
