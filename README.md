@@ -94,4 +94,4 @@ The two files have 6,497 people. 3,274 are in the analysis. Each row that was re
 | `python/` | Runs the SQL, calculates the intervals and draws the chart |
 | `data/` | Results and cleaning counts, with no individual answers |
 
-By Johany Cortorreal. Prepared with the help of AI (Claude).
+By Johany Cortorreal. I used AI (Claude) as a tool for the code, analysis and drafting. I am responsible for this work.
