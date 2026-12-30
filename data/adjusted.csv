@@ -1,0 +1,21 @@
+year,held_equal,people,gap_points,ci_low,ci_high
+2018,nothing held equal,1383,18.4,7.2,29.7
+2018,hours only,1383,17.3,5.7,28.9
+2018,pay only,1383,17.7,6.2,29.2
+2018,occupation only,1383,18.3,7.5,29.2
+2018,age only,1383,17.9,7.3,28.5
+2018,sex only,1383,19.0,7.4,30.7
+2018,education only,1383,18.3,6.9,29.7
+2018,all six held equal,1383,16.5,4.9,28.1
+2018,"nothing held equal, only people with every answer",1134,13.3,2.1,24.5
+2018,"all six held equal, only people with every answer",1134,10.4,-0.9,21.6
+2022,nothing held equal,1891,27.8,18.4,37.2
+2022,hours only,1891,27.5,17.7,37.2
+2022,pay only,1891,28.0,18.5,37.6
+2022,occupation only,1891,29.1,19.7,38.5
+2022,age only,1891,28.9,19.1,38.7
+2022,sex only,1891,27.2,17.9,36.5
+2022,education only,1891,27.8,18.6,37.0
+2022,all six held equal,1891,29.1,19.3,38.9
+2022,"nothing held equal, only people with every answer",1441,27.1,15.9,38.3
+2022,"all six held equal, only people with every answer",1441,28.2,16.8,39.7
