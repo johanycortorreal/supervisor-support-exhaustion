@@ -94,7 +94,12 @@ The two files have 6,497 people. 3,274 are in the analysis. Each row that was re
 | `python/` | Runs the SQL, calculates the intervals and draws the chart |
 | `data/` | Results and cleaning counts, with no individual answers |
 
+## Why I looked at this
+I've worked where a supervisor notices you're worn out, and I've worked where everything was about the numbers. Social services take compassion, humanity, heart and passion, and burnout is just around the corner. Supervision is key, but it has to work together with training, self-care and staff meetings.
+
+This is my experience, not a result of the survey.
+
 ## How to cite this
 Cortorreal, J. (2026). *Workers with a helpful supervisor report less exhaustion* (Version 1.0.0) [Independent data analysis]. Zenodo. https://doi.org/10.5281/zenodo.25808136
 
-By Johany Cortorreal. I used AI (Claude) as a tool for the code, analysis and drafting. I am responsible for this work.
+By Johany Cortorreal. I used AI (Claude) as a tool for the code, analysis and drafting. I reviewed the results and I am responsible for them.
